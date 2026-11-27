@@ -53,3 +53,6 @@ Pada thread juga ditambahkan jeda 1 detik sebagai simulasi proses database yang 
 2. Import `database/inventory_gudang.sql` melalui phpMyAdmin.
 3. Masukkan `mysql-connector-j.jar` ke folder `lib/` dan tambahkan ke Referenced Libraries di VS Code.
 4. Jalankan `Main.java`.
+
+###GUI
+<img width="626" height="467" alt="image" src="https://github.com/user-attachments/assets/1c85e788-2d3d-4ada-850a-a41ed349b168" />
