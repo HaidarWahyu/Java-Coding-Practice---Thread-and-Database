@@ -56,6 +56,6 @@ Pada thread juga ditambahkan jeda 1 detik sebagai simulasi proses database yang 
 
 
 
-###GUI
+## GUI
 
 <img width="626" height="467" alt="image" src="https://github.com/user-attachments/assets/1c85e788-2d3d-4ada-850a-a41ed349b168" />
